@@ -86,9 +86,25 @@ When prompted, enter the full path of the file you want to send. The server crea
 
 The TCP file-transfer program uses port `5001`. The UDP example also uses port `5001`, but UDP and TCP are separate transport protocols, so they can use the same port number.
 
-## Screenshots
+## Additional Lab Execution
 
-Screenshots of program execution can be stored in the `screenshots/` directory.
+The following table displays lab execution screenshots in three columns.
+
+<table>
+  <tr>
+    <th>Screenshot 1</th>
+    <th>Screenshot 2</th>
+    <th>Screenshot 3</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/screenshot1.png" alt="Lab execution screenshot 1" width="320"></td>
+    <td><img src="screenshots/screenshot2.png" alt="Lab execution screenshot 2" width="320"></td>
+    <td><img src="screenshots/screenshot3.png" alt="Lab execution screenshot 3" width="320"></td>
+  </tr>
+</table>
+
+Add the three original screenshot files to the `screenshots/` directory using these exact names:
+`screenshot1.png`, `screenshot2.png`, and `screenshot3.png`.
 
 ## Notes
 
