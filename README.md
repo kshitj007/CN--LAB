@@ -86,25 +86,48 @@ When prompted, enter the full path of the file you want to send. The server crea
 
 The TCP file-transfer program uses port `5001`. The UDP example also uses port `5001`, but UDP and TCP are separate transport protocols, so they can use the same port number.
 
-## Additional Lab Execution
+## Project Structure
 
-The following table displays lab execution screenshots in three columns.
+```text
+CN--LAB/
+├── dns_client.py
+├── dns_server.py
+├── first_program_client.py
+├── first_program_server.py
+├── udp_client.py
+├── udp_server.py
+├── tcpclient.py
+├── tcpserver.py
+├── received_files/       # Created by the TCP file server
+├── screen shot/
+│   ├── Screenshot 2026-12-07 143445.png
+│   ├── Screenshot 2026-12-07 150335.png
+│   ├── Screenshot 2026-12-14 144927.png
+│   ├── Screenshot 2026-12-19 145918.png
+│   ├── Screenshot 2026-12-19 150106.png
+│   └── Screenshot 2026-12-19 150227.png
+└── README.md
+```
 
-<table>
-  <tr>
-    <th>Screenshot 1</th>
-    <th>Screenshot 2</th>
-    <th>Screenshot 3</th>
-  </tr>
-  <tr>
-    <td><img src="screenshots/screenshot1.png" alt="Lab execution screenshot 1" width="320"></td>
-    <td><img src="screenshots/screenshot2.png" alt="Lab execution screenshot 2" width="320"></td>
-    <td><img src="screenshots/screenshot3.png" alt="Lab execution screenshot 3" width="320"></td>
-  </tr>
-</table>
+## Execution Screenshots
 
-Add the three original screenshot files to the `screenshots/` directory using these exact names:
-`screenshot1.png`, `screenshot2.png`, and `screenshot3.png`.
+### DNS Lookup
+
+![DNS lookup execution](screen%20shot/Screenshot%202026-12-07%20143445.png)
+
+### UDP Client-Server Communication
+
+![UDP client-server execution](screen%20shot/Screenshot%202026-12-07%20150335.png)
+
+### TCP File Transfer
+
+![TCP file transfer execution](screen%20shot/Screenshot%202026-12-14%20144927.png)
+
+### Additional Lab Execution
+
+| Screenshot 1 | Screenshot 2 | Screenshot 3 |
+|---|---|---|
+| ![Lab execution 1](screen%20shot/Screenshot%202026-12-19%20145918.png) | ![Lab execution 2](screen%20shot/Screenshot%202026-12-19%20150106.png) | ![Lab execution 3](screen%20shot/Screenshot%202026-12-19%20150227.png) |
 
 ## Notes
 
