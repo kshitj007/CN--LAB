@@ -6,40 +6,93 @@ Computer Networks lab programs written in Python.
 
 | Program | Files | Description |
 |---|---|---|
-| TCP DNS client-server | `dns_client.py`, `dns_server.py` | Client sends a domain name to the server. The server resolves it and returns IPv4 addresses. |
-| TCP client-server | `first_program_client.py`, `first_program_server.py` | Basic TCP client and server communication. |
-| UDP client-server | `udp_client.py`, `udp_server.py` | Sends messages between a UDP client and server. Type `exit` to stop the client. |
+| DNS resolution using TCP | `dns_client.py`, `dns_server.py` | The client sends a domain name to the server. The server resolves it and returns the IP addresses. |
+| DNS resolution example | `first_program_client.py`, `first_program_server.py` | An additional client-server example for domain-name resolution. |
+| UDP client-server messaging | `udp_client.py`, `udp_server.py` | Exchanges messages using UDP. Type `exit` to stop the client and server. |
+| TCP file transfer | `tcpclient.py`, `tcpserver.py` | Transfers a file from the client to the server. The server saves received files in the `received_files` directory. |
 
 ## Requirements
 
 - Python 3
-- No third-party Python packages are required.
+- No third-party Python packages are required. The programs use Python's standard library.
 
-## Run the programs
+## How to run
 
-Open two terminals in the project folder.
+Open two terminals in the project folder for each client-server program. Start the server in one terminal, then run the matching client in the other.
 
-### DNS client-server
+### 1. DNS resolution using TCP
 
-1. Start the server: `python dns_server.py`
-2. In the second terminal, run: `python dns_client.py`
-3. Enter a domain name, such as `google.com`.
+Terminal 1:
 
-### TCP client-server
+```bash
+python dns_server.py
+```
 
-1. Start the server: `python first_program_server.py`
-2. In the second terminal, run: `python first_program_client.py`
+Terminal 2:
 
-### UDP client-server
+```bash
+python dns_client.py
+```
 
-1. Start the server: `python udp_server.py`
-2. In the second terminal, run: `python udp_client.py`
-3. Enter messages. Type `exit` to stop the client.
+Enter a domain name, such as `google.com`, when prompted.
+
+### 2. DNS resolution example
+
+Terminal 1:
+
+```bash
+python first_program_server.py
+```
+
+Terminal 2:
+
+```bash
+python first_program_client.py
+```
+
+Enter a domain name when prompted.
+
+### 3. UDP client-server messaging
+
+Terminal 1:
+
+```bash
+python udp_server.py
+```
+
+Terminal 2:
+
+```bash
+python udp_client.py
+```
+
+Enter messages in the client. Type `exit` to stop the client and server.
+
+### 4. TCP file transfer
+
+Terminal 1:
+
+```bash
+python tcpserver.py
+```
+
+Terminal 2:
+
+```bash
+python tcpclient.py
+```
+
+When prompted, enter the full path of the file you want to send. The server creates the `received_files` directory automatically and saves the received file there.
+
+The TCP file-transfer program uses port `5001`. The UDP example also uses port `5001`, but UDP and TCP are separate transport protocols, so they can use the same port number.
 
 ## Screenshots
 
-See the [screenshots](screenshots/) folder for program output and VS Code captures.
+Screenshots of program execution can be stored in the `screenshots/` directory.
 
-## Note
+## Notes
 
-The examples use `127.0.0.1` and are intended to run on the same computer. For communication between different computers, change the host address to the server computer's reachable IP address and allow the selected port through the firewall.
+- The examples use localhost addresses and are configured for testing on the same computer.
+- For communication between different computers, change the client's host setting to the server computer's reachable IPv4 address.
+- Allow the required port through the server computer's firewall when testing across a network.
+- Run the matching server before starting its client.
